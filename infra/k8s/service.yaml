@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: goofy-govind-4285fd0051-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: goofy-govind-4285fd0051
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
